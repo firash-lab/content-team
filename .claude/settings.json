@@ -1,0 +1,75 @@
+{
+  "permissions": {
+    "ask": [
+      "mcp__Gmail__send_message",
+      "mcp__Gmail__reply",
+      "mcp__Gmail__forward",
+      "mcp__Windsor_ai__execute_action",
+      "mcp__Windsor_ai__create_destination_task",
+      "mcp__TikTok_for_Business__smart_plus_campaign_create",
+      "mcp__TikTok_for_Business__smart_plus_campaign_update",
+      "mcp__TikTok_for_Business__smart_plus_campaign_status_update",
+      "mcp__TikTok_for_Business__smart_plus_adgroup_create",
+      "mcp__TikTok_for_Business__smart_plus_adgroup_update",
+      "mcp__TikTok_for_Business__smart_plus_adgroup_status_update",
+      "mcp__TikTok_for_Business__smart_plus_adgroup_budget_update",
+      "mcp__TikTok_for_Business__smart_plus_ad_create",
+      "mcp__TikTok_for_Business__smart_plus_ad_update",
+      "mcp__TikTok_for_Business__smart_plus_ad_status_update",
+      "mcp__TikTok_for_Business__bc_create",
+      "mcp__TikTok_for_Business__tool_execute",
+      "mcp__Supermetrics_Marketing_Analytics__manage_campaign",
+      "mcp__Supermetrics_Marketing_Analytics__manage_social_media",
+      "mcp__Supermetrics_Marketing_Analytics__activation_audience_create",
+      "mcp__Canva__publish-brand-template",
+      "mcp__Google_Drive__share_file",
+      "mcp__Gmail__trash_message",
+      "mcp__Gmail__trash_thread",
+      "mcp__Gmail__delete_draft",
+      "mcp__Gmail__delete_label",
+      "mcp__Gmail__mark_message_spam",
+      "mcp__Gmail__mark_thread_spam",
+      "mcp__Google_Drive__trash_file",
+      "mcp__Google_Drive__update_file",
+      "mcp__Google_Drive__create_file",
+      "mcp__Google_Drive__copy_file",
+      "mcp__Google_Drive__request_access",
+      "mcp__Google_Docs__update_doc",
+      "mcp__Google_Slides__update_presentation",
+      "mcp__Google_Sheets__append_values",
+      "mcp__Google_Sheets__update_values",
+      "mcp__Google_Sheets__update_formulas",
+      "mcp__Google_Sheets__batch_clear_values",
+      "mcp__Google_Sheets__update_spreadsheet",
+      "mcp__Google_Sheets__insert_dimension",
+      "mcp__Google_Sheets__copy_sheet_to_another_spreadsheet",
+      "mcp__Canva__comment-on-design",
+      "mcp__Canva__reply-to-comment",
+      "mcp__Canva__upload-asset-from-url",
+      "mcp__Canva__create-brand-template-draft",
+      "mcp__Windsor_ai__upload_files",
+      "mcp__Windsor_ai__create_custom_field",
+      "mcp__Windsor_ai__contact_windsor",
+      "mcp__Supermetrics_Marketing_Analytics__manage_activation_query",
+      "mcp__Supermetrics_Marketing_Analytics__activation_query_run",
+      "mcp__Supermetrics_Marketing_Analytics__manage_dashboards",
+      "mcp__Supermetrics_Marketing_Analytics__manage_audits_and_monitors",
+      "mcp__Supermetrics_Marketing_Analytics__manage_business_context",
+      "mcp__Supermetrics_Marketing_Analytics__manage_user_and_team",
+      "mcp__Supermetrics_Marketing_Analytics__contact_supermetrics"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/approval-guard.py"
+          }
+        ]
+      }
+    ]
+  }
+}
