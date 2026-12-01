@@ -8,8 +8,8 @@ Updated by the CEO after every finished task.
 
 | Member | Level | Tasks done | Last task |
 |---|---|---|---|
-| trend-hunter | Trainee | 0 | — |
-| idea-writer | Trainee | 0 | — |
+| trend-hunter | Trainee | 1 | lavache-mini-feteer-dec (2026-12-01) |
+| idea-writer | Trainee | 1 | lavache-mini-feteer-dec (2026-12-01) |
 | script-writer | Trainee | 0 | — |
 | hook-editor | Trainee | 0 | — |
 | caption-writer | Trainee | 0 | — |
@@ -19,7 +19,7 @@ Updated by the CEO after every finished task.
 | scheduler | Trainee | 0 | — |
 | community-manager | Trainee | 0 | — |
 | analyst | Trainee | 0 | — |
-| researcher | Trainee | 0 | — |
+| researcher | Trainee | 1 | lavache-mini-feteer-dec (2026-12-01) |
 | fact-checker | Trainee | 0 | — |
 | ads-manager | Trainee | 0 | — |
 | quality-reviewer | Trainee | 0 | — |
@@ -27,10 +27,10 @@ Updated by the CEO after every finished task.
 ## What each member learned
 
 ### trend-hunter
-- _Nothing yet._
+- Saudi seasonal dates (exams, sports, Riyadh Season) are mostly unofficial or conflicting — mark them partial, send to fact-checker, and scan the news for sensitive events before suggesting hook wording.
 
 ### idea-writer
-- _Nothing yet._
+- A "safe" track must be safe in the visuals too (packaging, sleeves, props), not just the words — check reference images before calling an idea brand-free.
 
 ### script-writer
 - _Nothing yet._
@@ -60,7 +60,7 @@ Updated by the CEO after every finished task.
 - _Nothing yet._
 
 ### researcher
-- _Nothing yet._
+- For co-branded content, check first whether the partnership is public and the trademark is cleared — it decides whether the character can appear at all.
 
 ### fact-checker
 - _Nothing yet._
