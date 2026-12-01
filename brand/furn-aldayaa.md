@@ -38,3 +38,5 @@ Source: pages the owner shared on 2026-12-01 (p10, p16, p21–23), saved in `bra
 
 ## Product facts confirmed by owner
 - «بوكس ميني فويتيه لافاش كيري»: 9 pieces per box, 69 SAR incl. VAT. December offer: 2 boxes for 119 SAR incl. VAT instead of 138. No discount licence needed (owner).
+- Allowed claims: «مستوردة من فرنسا» (app wording, 🇫🇷 OK); «تنأكل باردة أو ساخنة». Not used: «البقرة الضاحكة» (use «لافاش كيري»), code DAYAA10 during the campaign, calories, "arrives hot".
+- Music: only licensed in-app audio (TikTok Commercial Music Library / Instagram audio library) or original sound.
