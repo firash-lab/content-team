@@ -1,0 +1,33 @@
+# Furn Al Dayaa — Brand reference (from Brand Guidelines v1.0)
+
+Source: pages the owner shared on 2026-12-01, saved in `brand/guidelines/`. Every member reads this before visual or on-screen text work.
+
+## Logo (p10)
+- Symbol: rolling pin with wheat ears, gold gradient with dark-brown ends. Logotype: «فرن الضيعة» / "Furn Al Dayaa" in dark brown, with ®.
+- Use the official logo file only. Don't redraw it, recolour it or change its proportions.
+
+## Typefaces (p21–23) — external design work (posts, videos, ads)
+| Use | Arabic | English |
+|---|---|---|
+| Title (main, little/no body copy) | GE SS Two Bold | Whitney Bold |
+| Subtitle / supporting line | GE SS Two Medium | Whitney Medium |
+| Headline (over body text) | GE SS Two Medium | Whitney Medium |
+| Body | GE SS Two Light | Whitney Book |
+
+- Arabic text in all design work **must** be GE SS Two. English **must** be Whitney.
+- Internal/office documents only: Roboto (and Winsoft Naskh Pro). Not for social content.
+- Style colours: Title and Subtitle in gold; Headline and Body in dark grey.
+
+## Colours (sampled from the guideline pages — approximate; replace with official codes if the full guide lists them)
+| Role | Hex (approx.) |
+|---|---|
+| Gold (titles, symbol) | #CDA041 |
+| Dark brown (logotype, page tabs) | #402C2E |
+| Deep brown (symbol ends) | #612E23 |
+| Dark grey (headline/body) | #3E3E3F |
+| Light background | #F6F6F6 |
+
+## Notes for the team
+- The current Lavache post (`work/lavache-mini-feteer-dec/refs/post.jpg`) uses a **navy** band. The guideline palette is **gold + dark brown**. Owner to decide which one the campaign follows.
+- GE SS Two and Whitney are licensed fonts and probably not built into Canva. The brand's font files have to be uploaded to the Canva Brand Kit.
+- App link: not in these pages, still waiting on the owner.
