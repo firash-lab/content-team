@@ -32,6 +32,9 @@ Source: pages the owner shared on 2026-12-01 (p10, p16, p21–23), saved in `bra
 | Light background | #F6F6F6 |
 
 ## Notes for the team
-- The current Lavache post (`work/lavache-mini-feteer-dec/refs/post.jpg`) uses a **navy** band. The guideline palette is **gold + dark brown**. Owner to decide which one the campaign follows.
+- The current Lavache post (`work/lavache-mini-feteer-dec/refs/post.jpg`) uses a **navy** band. The guideline palette is **gold + dark brown**. **Owner decision (2026-12-01): this campaign (Lavache mini feteer, December) uses NAVY**: #141B2E band, #EFC47A gold, #F6ECDC light (approx., sampled from post.jpg). Fonts and logo rules from this guide still apply.
 - GE SS Two and Whitney are licensed fonts and probably not built into Canva. The brand's font files have to be uploaded to the Canva Brand Kit.
-- App link: not in these pages, still waiting on the owner.
+- **App download link (owner, 2026-12-01):** https://furnaldayaa.go.link/jy938. Use it in story link stickers (IG + Snap) and in the bio. Don't paste it into IG/TikTok captions, because links there aren't clickable.
+
+## Product facts confirmed by owner
+- «بوكس ميني فويتيه لافاش كيري»: 9 pieces per box, 69 SAR incl. VAT. December offer: 2 boxes for 119 SAR incl. VAT instead of 138. No discount licence needed (owner).
