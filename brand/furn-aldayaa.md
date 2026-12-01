@@ -1,10 +1,14 @@
 # Furn Al Dayaa — Brand reference (from Brand Guidelines v1.0)
 
-Source: pages the owner shared on 2026-12-01, saved in `brand/guidelines/`. Every member reads this before visual or on-screen text work.
+Source: pages the owner shared on 2026-12-01 (p10, p16, p21–23), saved in `brand/guidelines/`. Every member reads this before visual or on-screen text work.
 
 ## Logo (p10)
 - Symbol: rolling pin with wheat ears, gold gradient with dark-brown ends. Logotype: «فرن الضيعة» / "Furn Al Dayaa" in dark brown, with ®.
 - Use the official logo file only. Don't redraw it, recolour it or change its proportions.
+- **Monochrome versions (p16):** black logotype (for light backgrounds) and **white logotype (for dark backgrounds)**. The guide says use monochrome only when the primary colours can't be reproduced properly.
+  - Team rule: the primary full-colour logo goes on light areas (e.g. a cream/white logo box). Use the white mono logo only on dark panels where the primary logo wouldn't read.
+- **Clear space:** keep the "X" margin (about the height of the symbol's centre piece) empty on all sides. No text, stickers or edges inside it.
+- **Minimum size:** small-scale use is 100–150px wide. Never smaller.
 
 ## Typefaces (p21–23) — external design work (posts, videos, ads)
 | Use | Arabic | English |
